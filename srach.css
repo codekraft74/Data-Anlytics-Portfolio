@@ -1,0 +1,29 @@
+#suggestionBox {
+  position: absolute;
+  z-index: 999;
+  background: #fff;
+  width: 95%;
+  max-width: 500px;
+  list-style: none;
+  padding: 0;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  display: none;
+  max-height: 250px;
+  overflow-y: auto;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+
+  /* Default (desktop/larger screen) → right align */
+  right: 0;
+  left: auto;
+}
+
+/* Mobile screens (<= 768px) → center align */
+@media (max-width: 768px) {
+  #suggestionBox {
+    left: 50%;
+    transform: translateX(-50%);
+    right: auto;
+  }
+}

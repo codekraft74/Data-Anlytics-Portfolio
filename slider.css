@@ -1,0 +1,169 @@
+ /* Sidebar Container */
+ .sidebar {
+     position: fixed;
+     top: 0;
+     right: -500px;
+     width: 390px;
+     height: 100vh;
+     background: #fff;
+     color: #000;
+     padding: 20px;
+     box-shadow: -4px 0 12px rgba(0, 0, 0, 0.3);
+     transition: right 0.4s ease-in-out;
+     display: flex;
+     flex-direction: column;
+     z-index: 9999;
+ }
+
+ .togelC {
+     font-size: 25px;
+     cursor: pointer;
+     font-weight: bold;
+ }
+ .sucses-message{
+    margin-bottom: 12px;
+ }
+ .rigt-ico{
+    background-color: #fff;
+    padding: 5px;
+    border-radius: 50px;
+    color: green;
+    font-weight: bold;
+    margin-right: 5px;
+ }
+ .eror-ico{
+    background-color: #000000;
+    padding: 5px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-right: 5px;
+ }
+
+
+
+
+ .proses {
+     padding: 10px;
+     background-color: #819df8;
+     color: #ffffff;
+     margin-bottom: 5px;
+     font-size: 15px;
+     font-weight: bold;
+     transition: 0.4s ease-in-out;
+     border-radius: 7px;
+
+ }
+
+ .sucses {
+     padding: 10px;
+     background-color: #0dd23b;
+     color: #fff;
+     margin-bottom: 10px;
+     font-size: 15px;
+     font-weight: bold;
+     transition: 0.4s ease-in-out;
+     border-radius: 7px;
+
+ }
+
+ .error {
+     padding: 10px;
+     background-color: #000000;
+     color: #ff0000;
+     margin-bottom: 5px;
+     font-size: 15px;
+     font-weight: bold;
+     transition: 0.4s ease-in-out;
+     border-radius: 7px;
+ }
+
+ /* Active class */
+ .sidebar.active {
+     right: 0;
+ }
+
+ /* Heading */
+ .sidebar h2 {
+     margin: 50px 0 20px;
+     font-size: 22px;
+     text-align: center;
+     color: #000;
+ }
+
+ /* Form */
+ .sidebar .form-group {
+     margin-bottom: 15px;
+ }
+
+ .sidebar .form-group input {
+     width: 100%;
+     padding: 10px 12px;
+     border-radius: 8px;
+     border: none;
+     outline: none;
+     font-size: 15px;
+     background: #e7e7fa;
+     color: #000;
+ }
+
+ /* Submit Button */
+ .sidebar .submit-btn {
+     margin-top: 10px;
+     padding: 12px;
+     background: #5666f7;
+     border: none;
+     border-radius: 8px;
+     font-size: 16px;
+     font-weight: bold;
+     color: white;
+     cursor: pointer;
+     transition: 0.3s;
+ }
+
+ .sidebar .submit-btn:hover {
+     background: #3b41ec;
+ }
+
+ /* Info Box (text + gmail) */
+ .sidebar .info-box {
+     margin-top: 20px;
+     text-align: center;
+ }
+
+ .sidebar .info-box .short-text {
+     font-size: 14px;
+     font-weight: bold;
+     color: #444;
+     margin-bottom: 6px;
+ }
+
+ .sidebar .info-box .gmail-text {
+     font-size: 15px;
+     color: #222;
+     font-weight: 500;
+ }
+
+ /* Social Icons */
+ .sidebar .social-icons {
+     text-align: center;
+     margin-top: 15px;
+     /* just below gmail */
+ }
+
+ .sidebar .social-icons a {
+     margin: 0 10px;
+     font-size: 34px;
+     color: #555;
+     transition: color 0.3s;
+ }
+
+ .sidebar .social-icons a:hover {
+     color: #4a1ace;
+ }
+
+
+
+
+ .sliderOPEN {
+     right: 0;
+ }

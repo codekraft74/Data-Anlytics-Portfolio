@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+     <!-- Basic Meta Tags -->
+  <title>Showcase — Data Analytics Projects | EDA, Dashboards, ML, NLP</title>
+  <meta name="description" content="Explore a collection of real-world Data Analytics projects including EDA, dashboards, machine learning models, time-series analysis, NLP and more with images, descriptions, tags and source links.">
+  <meta name="keywords" content="Data Analytics Projects, EDA, Dashboards, Machine Learning, Time Series, NLP, Data Science Showcase, Data Visualization, Real-world Data Projects">
+  <meta name="author" content="Your Name">
+
+  <!-- Open Graph (for social media sharing like LinkedIn, Facebook) -->
+  <meta property="og:title" content="Showcase — Data Analytics Projects">
+  <meta property="og:description" content="Collection of real-world data analytics projects: EDA, dashboards, ML models, time-series, NLP and more. Each project has image, description, tags and source links.">
+  <meta property="og:image" content="https://yourwebsite.com/preview-image.jpg">
+  <!-- <meta property="og:url" content="https://yourwebsite.com"> -->
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card (for Twitter/X sharing) -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Showcase — Data Analytics Projects">
+  <meta name="twitter:description" content="Explore real-world data analytics projects: EDA, dashboards, ML, NLP, and more with descriptions and source links.">
+  <meta name="twitter:image" content="https://yourwebsite.com/preview-image.jpg">
+
+  <!-- Mobile Optimization -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="srach.css">
+    <link rel="stylesheet" href="slider.css">
+    <link rel="stylesheet" href="About.css">
+    <script src="About.js"></script>
+    <script type="module" src="sarch.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* ======= Reset ======= */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html,
+        body {
+            height: 100%;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            color: #222;
+            background: #f6f7fb;
+        }
+
+        /* ======= Header / Nav ======= */
+        header {
+            background: linear-gradient(90deg, #0f1724, #0b3a59);
+            color: #fff;
+            padding: 20px 3%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            box-shadow: 0 6px 18px rgba(10, 10, 20, 0.12);
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: white;
+        }
+
+        .brand .logo {
+            width: 46px;
+            height: 46px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #22c1c3, #5d5fe1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #dbeafe;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        /* ======= Search ======= */
+        .search-wrap {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 6px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .search-wrap input[type="search"] {
+            border: none;
+            outline: none;
+            padding: 8px 10px;
+            width: 300px;
+            color: white;
+            background: transparent;
+            font-size: 14px;
+
+        }
+
+        .search-wrap button {
+            border: none;
+            background: #ffb86b;
+            color: #0b1724;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 700;
+
+        }
+
+        /* ======= Hero ======= */
+        .hero {
+            padding: 56px 3% 36px;
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .hero .left {
+            max-width: 720px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            color: #061826;
+            margin-bottom: 12px;
+            line-height: 1.05;
+        }
+
+        .hero p {
+            color: #334155;
+            font-size: 16px;
+            margin-bottom: 16px;
+        }
+
+        .hero .cta {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 18px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .btn-primary {
+            background: #0b7285;
+            color: white;
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: #0b7285;
+            border: 2px solid rgba(11, 114, 133, 0.12);
+        }
+
+        .hero .right {
+            width: 420px;
+            height: 260px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 12px 30px rgba(11, 40, 60, 0.12);
+            background: url('/img/homeimg.jpg') center/cover no-repeat;
+        }
+
+        /* ======= Filters / Controls ======= */
+        .controls {
+            padding: 16px 3%;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .chip {
+            background: white;
+            padding: 8px 12px;
+            border-radius: 999px;
+            box-shadow: 0 3px 10px rgba(2, 6, 23, 0.06);
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .chip.active {
+            background: #0b7285;
+            color: white;
+        }
+
+        /* ======= Projects Grid ======= */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 12px 3% 60px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 18px;
+            margin-top: 14px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 22px rgba(9, 13, 20, 0.06);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card .body {
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            flex: 1;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            color: #0b1724;
+        }
+
+        .card p {
+            font-size: 13px;
+            color: #475569;
+            flex: 1;
+        }
+
+        .meta {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-top: 6px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #eef2ff;
+            color: #3730a3;
+            padding: 6px 8px;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 12px;
+        }
+
+        .card .actions {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+            flex-wrap: wrap;
+        }
+
+        .link-btn {
+            text-decoration: none;
+            padding: 8px 10px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 13px;
+        }
+
+        .view {
+            background: #0b7285;
+            color: white;
+        }
+
+        .source {
+            background: #e6e6e6;
+            color: #111;
+        }
+
+        /* ======= Load more ======= */
+        .load-more {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .small {
+            font-size: 13px;
+            color: #475569;
+        }
+
+        /* ======= Modal ======= */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 6, 23, 0.6);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 100;
+        }
+
+        .modal {
+            width: min(900px, 95%);
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(2, 6, 23, 0.5);
+            display: flex;
+            gap: 10px;
+            max-height: 85vh;
+            flex-wrap: wrap;
+        }
+
+        .modal .left {
+            width: 48%;
+        }
+
+        .modal .left img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .modal .right {
+            padding: 18px;
+            width: 52%;
+            overflow: auto;
+        }
+
+        .modal h2 {
+            margin-bottom: 10px;
+        }
+
+        .modal p {
+            color: #475569;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .close-btn {
+            background: #ef4444;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        /* ======= Footer ======= */
+        footer {
+            padding: 28px 3%;
+            background: #081127;
+            color: #cfe8ff;
+            margin-top: 40px;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 18px;
+        }
+
+        .footer-grid h4 {
+            color: #e6f7ff;
+            margin-bottom: 8px;
+        }
+
+        .socials {
+            display: flex;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        /* ======= Responsive ======= */
+        @media (max-width:1024px) {
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero .left {
+                max-width: 100%;
+            }
+
+            .hero .right {
+                width: 100%;
+                height: 220px;
+            }
+
+            .gmail {
+                overflow-wrap: anywhere;
+            }
+
+
+        }
+
+        @media (max-width:768px) {
+            nav ul {
+                display: none;
+            }
+
+            .search-wrap input {
+                width: 140px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .grid {
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            }
+
+
+        }
+
+        @media (max-width:560px) {
+            .togel {
+                display: block !important;
+            }
+
+            .hero {
+                padding: 30px 3%;
+            }
+
+            .hero h1 {
+                font-size: 24px;
+            }
+
+            .hero .cta {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .hero .right {
+                height: 180px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .modal {
+                flex-direction: column;
+            }
+
+            .modal .left,
+            .modal .right {
+                width: 100%;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .search-wrap {
+                margin: auto;
+
+            }
+
+            .search-wrap button {
+                display: none;
+            }
+
+            .togel {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 6px;
+                width: fit-content;
+                padding: 8px;
+                margin-left: 150px;
+                cursor: pointer;
+                border-radius: 6px;
+                transition: 0.3s ease;
+            }
+
+            .togel:hover {
+                background-color: #5771f5;
+                color: black;
+            }
+
+            .togel span {
+                display: block;
+                width: 25px;
+                height: 3px;
+                background: #fff;
+                border-radius: 2px;
+                transition: 0.3s ease;
+                margin-top: 6px;
+            }
+
+
+        }
+
+        .togel {
+            display: none;
+        }
+
+        .source {
+            background-color: orange;
+            /*btn ka bagrunde color hey video ke */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="togelC">&#10005</div>
+        <h2>Contact Form</h2>
+
+        <div class="form-group">
+            <div class="sucses-message"></div>
+            <input type="text" placeholder="Enter Name">
+        </div>
+        <div class="form-group">
+            <input type="email" placeholder="Enter Gmail">
+        </div>
+        <div class="form-group">
+            <input type="number" placeholder="Enter Number">
+        </div>
+
+        <button class="submit-btn">Submit</button>
+
+        <!-- Extra Text + Gmail -->
+        <div class="info-box">
+            <p>Have questions? Contact us today!
+            <a style="color: #0e0495;" href="mailto:aanchaluke421@gmail.com?subject=Hello&body=I want to connect with you" class="gmail-text">
+                aanchaluke421@gmail.com
+            </a></p>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="https://github.com/codekraft74/Data-Analytics-Projects"><i class="fab fa-github"></i></a>
+            <a style="color: #0e0495;" href="http://www.linkedin.com/in/aanchal-uke-b4892837b"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </div>
+
+
+
+    <!-- Header -->
+    <header>
+        <a class="brand">
+            <div class="logo">DA</div>
+            <div>
+                <div style="font-weight:800; font-size:16px;">DataAnalytics</div>
+                <div style="font-size:11px; color:#cfe8ff; margin-top:2px;">Projects Portfolio</div>
+            </div>
+            <div class="togel">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about-me">About</a></li>
+            </ul>
+        </nav>
+
+        <!-- SEARCH BAR (NO JS) -->
+        <form class="search-wrap" role="search" aria-label="search" onsubmit="return false;">
+            <input type="search" name="q" class="search-input" placeholder="Search projects or text..." />
+            <button class="togelpc">Contact US</button>
+        </form>
+    </header>
+    <!-- Suggestion Box -->
+    <ul id="suggestionBox"></ul>
+    <!-- Dark Overlay -->
+    <div id="overlay"
+        style="display:none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: rgba(0,0,0,0.7); z-index: 998;">
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="left">
+            <h1>Showcase — Data Analytics Projects</h1>
+            <p>Collection of real-world data projects: EDA, dashboards, ML models, time-series, NLP and more. Each
+                project has
+                image, description, tags and source links.</p>
+            <div class="cta">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a class="btn btn-ghost">Contact / Collaborate</a>
+            </div>
+        </div>
+        <div class="right" aria-hidden="true"></div>
+    </section>
+
+    <!-- Controls / Filters -->
+    <div class="controls container" style="align-items:center;">
+        <div id="filter-all" class="chip active" data-filter="all">All</div>
+        <div class="chip" data-filter="Hospital">Hospital</div>
+        <div class="chip" data-filter="sales">sales</div>
+    </div>
+
+    <!-- Projects Grid -->
+    <main id="projects" class="container">
+        <h2 style="color:#0b1724;">Featured Projects</h2>
+        <p class="small" style="margin-top:8px;">Explore interactive project dashboards with detailed insights.
+            Use filters to quickly find the project you need.</p>
+
+        <div id="grid" class="grid" aria-live="polite">
+            <!-- Project card 1 -->
+            <article class="card" data-tags="sales">
+                <img src="img/projects1.jpg" alt="Sales Dashboard">
+                <div class="body">
+                    <h3>Adidas Sales Analytics</h3>
+                    <p>Interactive retail sales dashboard showing region-wise KPIs, monthly trends and top products.
+                        Built with
+                        pandas, plotly and deployed as a static dashboard.</p>
+                    <div class="meta">
+                        <div class="tag">EDA</div>
+                        <div class="tag">Python</div>
+                        <div class="tag">Power BI</div>
+                        <div style="margin-left:auto; font-size:12px; color:#94a3b8;">Updated: Apr 2025</div>
+                    </div>
+                    <div class="actions">
+                        <a class="link-btn view" href="#" data-id="p1">View</a>
+                        <a class="link-btn source"
+                            href="https://www.linkedin.com/posts/aanchal-uke-b4892837b_dataanalytics-python-powerbi-activity-7364882246618497024-4GZn?utm_source=social_share_video_v2&utm_medium=android_app&rcm=ACoAAFdsCKIBGOVv5jwbPuTBrYGp9i7XB4l1T1w&utm_campaign=copy_link"
+                            target="_blank" rel="noopener">Video</a>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- Project card Hospital 2 -->
+            <article class="card" data-tags="Hospital">
+                <img src="img/hd_page-0001.jpg" alt="Hospital">
+                <div class="body">
+                    <h3>Hospital Analytics</h3>
+                    <p>Patient admission trends, treatment efficiency, and resource utilization insights to improve
+                        hospital management and decision-making.</p>
+
+                    <div class="meta">
+                        <div class="tag">EDA</div>
+                        <div class="tag">Python</div>
+                        <div class="tag">Power BI</div>
+                        <div class="tag">Excel</div>
+                        <div style="margin-left:auto; font-size:12px; color:#94a3b8;">Updated: Jun 2025</div>
+                    </div>
+                    <div class="actions">
+                        <a class="link-btn view"
+                            href="https://github.com/codekraft74/Data-Analytics-Projects/tree/master/hospital_DA"
+                            data-id="p6">View</a>
+                        <a class="link-btn source"
+                            href="https://github.com/codekraft74/Data-Analytics-Projects/tree/master/hospital_DA"
+                            target="_blank" rel="noopener">Source</a>
+                        <a class="link-btn source"
+                            href="https://www.linkedin.com/posts/aanchal-uke-b4892837b_dataanalytics-python-powerbi-activity-7364637437395881987-G-NO?utm_source=share&utm_medium=member_android&rcm=ACoAAFdsCKIBGOVv5jwbPuTBrYGp9i7XB4l1T1w"
+                            target="_blank" rel="noopener">Video</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project card Hospital 2 -->
+            <article class="card" data-tags="Hospital">
+                <img src="img/hospital_appolo_page-0001.jpg" alt="Hospital">
+                <div class="body">
+                    <h3>Hospital Analytics</h3>
+                    <p>Patient admission trends, treatment efficiency, and resource utilization insights to improve
+                        hospital management and decision-making.</p>
+
+                    <div class="meta">
+                        <div class="tag">EDA</div>
+                        <div class="tag">Python</div>
+                        <div class="tag">Power BI</div>
+                        <div class="tag">Excel</div>
+                        <div style="margin-left:auto; font-size:12px; color:#94a3b8;">Updated: Jun 2025</div>
+                    </div>
+                    <div class="actions">
+                        <a class="link-btn view"
+                            href="https://github.com/codekraft74/Data-Analytics-Projects/tree/master/appolo_hospital"
+                            data-id="p6">View</a>
+                        <a class="link-btn source"
+                            href="https://github.com/codekraft74/Data-Analytics-Projects/tree/master/appolo_hospital"
+                            target="_blank" rel="noopener">Source</a>
+                        <a class="link-btn source"
+                            href="https://www.linkedin.com/posts/aanchal-uke-b4892837b_dataanalytics-python-excel-activity-7365202925259825152-ZAnf?utm_source=share&utm_medium=member_android&rcm=ACoAAFdsCKIBGOVv5jwbPuTBrYGp9i7XB4l1T1w"
+                            target="_blank" rel="noopener">Video</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- more project cards can be added similarly -->
+        </div>
+
+        <div class="load-more">
+            <button id="loadMore" class="btn btn-primary">Load More Projects</button>
+            <div class="small" style="margin-top:8px;">Tip: Use filters above to quickly find project types.</div>
+        </div>
+    </main>
+
+    <!-- Modal (hidden by default) -->
+    <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="left">
+                <img id="modalImage" src="" alt="Project image">
+            </div>
+            <div class="right">
+                <h2 id="modalTitle">Project Title</h2>
+                <p id="modalDesc">Project description goes here.</p>
+                <p><strong>Tags:</strong> <span id="modalTags"></span></p>
+                <div style="margin-top:12px;">
+                    <a id="modalSource" class="link-btn source" href="#" target="_blank" rel="noopener">View Source</a>
+                    <button id="closeModal" class="close-btn" style="margin-left:12px;">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== About Me Section ====== -->
+    <section id="about-me" class="about-me">
+        <div class="about-container">
+            <!-- Left side: About text -->
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p>
+                    Hi, I'm <strong>Aanchal Uke</strong>, a final year <strong>B.Tech AI/ML</strong> student at
+                    <strong>RGPV University</strong>, Bhopal.
+                    I am passionate about Artificial Intelligence, Machine Learning, and Data Analytics.
+                    My goal is to build innovative solutions that solve real-world problems.
+                </p>
+                <p>
+                    I belong to <strong>Bhopal</strong> and currently pursuing my studies here.
+                    Apart from academics, I enjoy working on projects involving data visualization,
+                    automation, and predictive modeling.
+                </p>
+                <button class="about-btn" onclick="toggleSkills()">Read More</button>
+            </div>
+
+            <!-- Right side: Image -->
+            <div class="about-image">
+                <img src="img/a2.png" alt="Anchal Uke">
+            </div>
+        </div>
+
+        <!-- Hidden Skills Section -->
+        <div id="skills-section" class="skills hidden">
+            <h3>My Skills</h3>
+            <div class="skills-roadmap">
+                <div class="skill skill1">Python</div>
+                <div class="skill skill2">SQL</div>
+                <div class="skill skill3">Excel</div>
+                <div class="skill skill4">Power BI</div>
+                <div class="skill skill5">Data Analytics</div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>DataAnalytics</h4>
+                <p style="color:#a7d8ff;">Curated collection of data projects for learning & hiring portfolios. Replace
+                    placeholders with your own projects & links.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <p><a href="#projects" style="color:#dff7ff; text-decoration:none;">Projects</a></p>
+                <p><a href="9302984613" style="color:#dff7ff; text-decoration:none;">Contact</a></p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p class="gmail">Email: aancgaluke421@gmail.com</p>
+                <p>Location: Remote / India</p>
+                <div class="socials">
+                    <div onclick="window.open('https://github.com/codekraft74/Data-Analytics-Projects')"
+                        style="background:#0ea5a4; padding:8px 10px; border-radius:8px; cursor: pointer;">Github</div>
+                    <div onclick="window.open('http://www.linkedin.com/in/aanchal-uke-b4892837b')"
+                        style="background:#60a5fa; padding:8px 10px; border-radius:8px; cursor: pointer;">LinkedIn
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="text-align:center; margin-top:14px; color:#9ecff1;">&copy; 2025 DataAnalytics — All rights reserved
+        </div>
+    </footer>
+
+    <script>
+
+        // ====== Filtering chips (JS allowed) ======
+        const chips = document.querySelectorAll('.chip');
+        const cards = document.querySelectorAll('#grid .card');
+
+        chips.forEach(chip => {
+            chip.addEventListener('click', () => {
+                // toggle active class
+                chips.forEach(c => c.classList.remove('active'));
+                chip.classList.add('active');
+
+                const filter = chip.dataset.filter; // e.g., "ml" or "all"
+                // show/hide cards
+                cards.forEach(card => {
+                    const tags = card.dataset.tags || '';
+                    if (filter === 'all' || tags.split(' ').includes(filter)) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+
+        // ====== Modal preview for View buttons ======
+        const modalBackdrop = document.getElementById('modalBackdrop');
+        const modalImage = document.getElementById('modalImage');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDesc = document.getElementById('modalDesc');
+        const modalTags = document.getElementById('modalTags');
+        const modalSource = document.getElementById('modalSource');
+
+        document.querySelectorAll('.link-btn.view').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                const card = btn.closest('.card');
+                const img = card.querySelector('img').src;
+                const title = card.querySelector('h3').innerText;
+                const desc = card.querySelector('p').innerText;
+                const tags = Array.from(card.querySelectorAll('.tag')).map(t => t.innerText).join(', ');
+                const source = card.querySelector('.source')?.href || '#';
+
+                modalImage.src = img;
+                modalTitle.innerText = title;
+                modalDesc.innerText = desc;
+                modalTags.innerText = tags;
+                modalSource.href = source;
+
+                modalBackdrop.style.display = 'flex';
+                modalBackdrop.setAttribute('aria-hidden', 'false');
+            });
+        });
+
+        document.getElementById('closeModal').addEventListener('click', () => {
+            modalBackdrop.style.display = 'none';
+            modalBackdrop.setAttribute('aria-hidden', 'true');
+        });
+        modalBackdrop.addEventListener('click', (e) => {
+            if (e.target === modalBackdrop) {
+                modalBackdrop.style.display = 'none';
+                modalBackdrop.setAttribute('aria-hidden', 'true');
+            }
+        });
+
+
+        // slider OPEN Code Start
+
+        let togelphone = document.querySelector(".togel");
+        let togelpc = document.querySelector(".togelpc");
+        let slideropen = document.querySelector(".sliderOPEN");
+        let slider = document.querySelector(".sidebar");
+        let togelClos = document.querySelector(".togelC")
+        let homepage = document.querySelector(".btn-ghost")
+
+        togelphone.addEventListener('click', () => {
+            slider.classList.add('sliderOPEN');
+        })
+        togelClos.addEventListener('click', () => {
+            slider.classList.remove('sliderOPEN');
+        })
+
+        togelpc.addEventListener('click', () => {
+            slider.classList.add('sliderOPEN');
+
+        })
+        // NEXT btn contact collaborte ki click karne par clider open karao;
+        homepage.addEventListener('click', () => {
+            slider.classList.toggle('sliderOPEN');
+
+        })
+
+
+        // contect ditayl form js
+
+        const submitBtn = document.querySelector(".submit-btn");
+        const inputs = document.querySelectorAll(".form-group input");
+        const successMessage = document.querySelector(".sucses-message");
+
+        function isValidGmail(email) {
+            const regex = /^[a-zA-Z0-9._%+-]+@gmail\.com$/;
+            return regex.test(email);
+        }
+
+        function isValidNumber(number) {
+            const regex = /^[0-9]{10}$/;
+            return regex.test(number);
+        }
+
+        submitBtn.addEventListener("click", () => {
+            const name = inputs[0].value.trim();
+            const email = inputs[1].value.trim();
+            const number = inputs[2].value.trim();
+
+            if (!name || !email || !number) {
+                successMessage.textContent = "⚠️ Please fill all fields.";
+                successMessage.style.color = "red";
+                return;
+            }
+
+            if (!isValidGmail(email)) {
+                successMessage.textContent = "⚠️ Please enter a valid Gmail address (example@gmail.com).";
+                successMessage.style.color = "red";
+                return;
+            }
+
+            if (!isValidNumber(number)) {
+                successMessage.textContent = "⚠️ Please enter a valid 10-digit mobile number.";
+                successMessage.style.color = "red";
+                return;
+            }
+
+            successMessage.textContent = "Processing...";
+            successMessage.style.color = "blue";
+
+            const payload = {
+                Name: name,
+                Email: email,
+                Number: number,
+                _subject: "New Contact Form Submission",
+                _template: "table"
+            };
+
+            fetch("https://formsubmit.co/ajax/primeprojects.dev@gmail.com", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload),
+            })
+                .then((res) => {
+                    if (res.ok) {
+                        successMessage.textContent = "";
+                        successMessage.classList.add('sucses');
+
+                        const span1 = document.createElement("span");
+                        span1.textContent = "✔️";
+                        span1.classList.add("rigt-ico");
+
+                        const span2 = document.createElement("span");
+                        span2.textContent = " Message sent successfully!";
+                        span2.classList.add("sucses");
+
+                        successMessage.appendChild(span1);
+                        successMessage.appendChild(span2);
+
+                        setTimeout(() => {
+                            successMessage.textContent = "";
+                            successMessage.classList.remove('sucses');
+                            if (typeof slider !== "undefined") {
+                                slider.classList.remove('sliderOPEN'); // safe check
+                            }
+                        }, 3000);
+
+                        inputs.forEach((input) => (input.value = ""));
+                    } else {
+                        throw new Error("Failed to send");
+                    }
+                })
+                .catch(() => {
+                    successMessage.classList.add("eror-ico");
+                    successMessage.textContent = "❌ Failed to send message. Try again.";
+                    successMessage.style.color = "red";
+
+                    setTimeout(() => {
+                        successMessage.classList.remove("eror-ico");
+                        successMessage.textContent = "";
+                    }, 2000);
+                });
+        });
+
+
+    </script>
+</body>
+
+</html>
